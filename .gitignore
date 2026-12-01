@@ -1,0 +1,17 @@
+/datasets
+.env
+/version_1
+/aux
+/tcc_models/trained_backbones
+/tcc_models/trained_backbones-v2
+/trained_backbones
+/Trained_Backbones
+*.png
+/Pipeline_Notebooks/Nodule_Jsrt
+/Pipeline_Notebooks/TrainFromScratch
+/Result_Logs
+/Images
+/Pipeline_Notebooks/NIH/V4-Discard
+/Pipeline_Notebooks/Nodule_Jsrt
+/TrainFromScratch
+/Result_Logs
